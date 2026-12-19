@@ -1,0 +1,7 @@
+ANDROID / TERMUX
+1) Termux uygulamasında Python kurulumu: pkg update && pkg install python
+2) ZIP'i Termux'un erişebildiği bir klasöre çıkarın.
+3) Proje klasörüne girin: cd LocalBusinessAI
+4) Başlatın: python tools/server.py
+5) Tarayıcıda http://127.0.0.1:4310 açın.
+Sunucuyu durdurmak için Termux'ta Ctrl+C kullanın.

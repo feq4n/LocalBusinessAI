@@ -1,0 +1,9 @@
+{
+  "language": "tr",
+  "dashboard_port": 4310,
+  "default_batch_size": 5,
+  "max_batch_size": 50,
+  "outreach_mode": "manual_only",
+  "auto_submit_forms": false,
+  "notes": "Original repo integrations are not configured. Add provider API keys only in local .env; never commit credentials."
+}
